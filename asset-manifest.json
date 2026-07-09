@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0c536cad.css",
+    "main.js": "/static/js/main.dce3e747.js",
+    "static/media/center-image.jpg": "/static/media/center-image.2d8ea7137158b3add80a.jpg",
+    "static/media/coinsmall.webp": "/static/media/coinsmall.f6f06ff640e5df45b650.webp",
+    "static/media/whatsapp.svg": "/static/media/whatsapp.a5b7019dda60358716061674ac9c42b4.svg",
+    "index.html": "/index.html",
+    "static/media/twitter.svg": "/static/media/twitter.a24e975c9f26cf2cfa88cf838266778d.svg",
+    "static/media/facebook.svg": "/static/media/facebook.08ed0d64ea14d23ab0528a12be12499c.svg",
+    "static/media/telegram.svg": "/static/media/telegram.c7b359a0105dea5ce0362d65465c4633.svg",
+    "main.0c536cad.css.map": "/static/css/main.0c536cad.css.map",
+    "main.dce3e747.js.map": "/static/js/main.dce3e747.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0c536cad.css",
+    "static/js/main.dce3e747.js"
+  ]
+}
